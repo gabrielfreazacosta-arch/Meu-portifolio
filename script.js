@@ -2,25 +2,17 @@
 
 (() => {
 
-  const CONFIG = {
-    email: '',
-    whatsapp: '5571992565286',
-    instagram: 'https://www.instagram.com/gabrielvidal2712/',
-    github: 'https://github.com/gabrielfreazacosta-arch',
-    linkedin: 'https://www.linkedin.com/in/gabriel-vidal-b94013415/',
-    location: '',
-    cv: { pt: '', en: '', es: '' }
-  };
+  const CONFIG = window.SITE_CONFIG || {};
 
   const PROJECTS = [
     {
       id: 'marcio-cars',
       category: 'systems',
       kind: 'client',
-      private: true,
+      private: false,
       role: 'fullstack',
       arch: ['Next.js', 'Prisma', 'PostgreSQL'],
-      status: 'building',
+      status: 'functional',
       stack: ['Next.js', 'React', 'TypeScript', 'Tailwind CSS', 'Node.js', 'PostgreSQL', 'Prisma', 'Git e GitHub', 'VS Code'],
       palette: { bg: '#27303a', surface: '#3a4552', accent: '#e0a458', ink: '#f2ede4' },
       cover: 'cars',
@@ -146,13 +138,6 @@
   ];
 
   const TESTIMONIALS = [
-  ];
-  const EDUCATION = [
-    { title: 'Python', org: 'Curso em Vídeo' },
-    { title: 'Missão Programação com IA do ZERO', org: 'DevClub' },
-    { title: 'JavaScript', org: 'Curso em Vídeo' },
-    { title: { pt: 'HTML5 e CSS3', en: 'HTML5 and CSS3', es: 'HTML5 y CSS3' }, org: 'Curso em Vídeo' },
-    { title: { pt: 'Lógica de Programação', en: 'Programming Logic', es: 'Lógica de Programación' }, org: 'Curso em Vídeo' }
   ];
 
   const LANG_NAMES = { pt: 'Português', en: 'English', es: 'Español' };
@@ -1003,13 +988,6 @@
   }
 
   function renderHeroExtras() {
-    const url = cvUrl();
-    const cvButton = $('#heroCv');
-    cvButton.hidden = !url;
-    if (url) cvButton.href = url;
-    const cvCard = $('#cvCard');
-    cvCard.hidden = !url;
-    if (url) $('#cvCardLink').href = url;
     const place = typeof CONFIG.location === 'string' ? CONFIG.location.trim() : '';
     const loc = $('#heroLoc');
     loc.hidden = !place;
@@ -1026,14 +1004,60 @@
       </figure></li>`).join('');
   }
 
-  function renderEducation() {
-    const items = EDUCATION.filter((item) => item && pick(item.title));
-    $('#education').hidden = items.length === 0;
-    $('#educationList').innerHTML = items.map((item) => {
-      const period = pick(item.period);
-      const org = pick(item.org);
-      return `<li><strong>${esc(pick(item.title))}</strong>${org ? `<span class="edu__org">${esc(org)}</span>` : ''}${period ? `<span class="edu__period">${esc(period)}</span>` : ''}</li>`;
-    }).join('');
+  function renderCv() {
+    const data = (I18N.cv && (I18N.cv[lang] || I18N.cv.pt)) || null;
+    const body = $('#cvBody');
+    if (!data) {
+      body.innerHTML = '';
+      return;
+    }
+    const url = cvUrl();
+    const place = typeof CONFIG.location === 'string' ? CONFIG.location.trim() : '';
+    const actions = url
+      ? `<div class="cv__actions"><a class="btn btn--primary" href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(t('cv.open'))}</a><a class="btn btn--ghost" href="${esc(url)}" download>${esc(t('cv.download'))}</a></div>`
+      : '';
+    const skills = data.skills.map((group) =>
+      `<div><dt>${esc(group.label)}</dt><dd><ul class="tags">${group.items.map((item) => `<li>${esc(item)}</li>`).join('')}</ul></dd></div>`).join('');
+    const rows = (list) => list.map((item) =>
+      `<li><strong>${esc(item.title)}</strong><span>${esc(item.org)}</span></li>`).join('');
+    body.innerHTML = `
+      <div class="cv__top">
+        <div class="cv__id">
+          <strong>Gabriel Vidal</strong>
+          <span>${esc(data.role)}</span>
+          ${place ? `<span>${esc(place)}</span>` : ''}
+        </div>
+        ${actions}
+      </div>
+      <div class="cv__grid">
+        <div class="cv__main">
+          <article class="cv-block">
+            <h3>${esc(t('cv.summary'))}</h3>
+            <p>${esc(data.summary)}</p>
+          </article>
+          <article class="cv-block">
+            <h3>${esc(t('cv.experience'))}</h3>
+            <div class="cv-job__head"><strong>${esc(data.job.title)}</strong><span>${esc(data.job.role)}</span></div>
+            <ul class="cv-bullets">${data.job.bullets.map((bullet) => `<li>${esc(bullet)}</li>`).join('')}</ul>
+          </article>
+        </div>
+        <div class="cv__side">
+          <article class="cv-block">
+            <h3>${esc(t('cv.skills'))}</h3>
+            <dl class="cv-skills">${skills}</dl>
+          </article>
+          <article class="cv-block">
+            <h3>${esc(t('cv.education'))}</h3>
+            <ul class="cv-list">${rows(data.education)}</ul>
+            <h3 class="cv-block__sub">${esc(t('cv.courses'))}</h3>
+            <ul class="cv-list">${rows(data.courses)}</ul>
+          </article>
+          <article class="cv-block">
+            <h3>${esc(t('cv.languages'))}</h3>
+            <ul class="cv-langs">${data.languages.map((item) => `<li><strong>${esc(item.name)}</strong><span>${esc(item.level)}</span></li>`).join('')}</ul>
+          </article>
+        </div>
+      </div>`;
   }
 
   function updateStructuredData() {
@@ -1052,6 +1076,7 @@
       jobTitle: t('meta.role'),
       description: t('meta.desc'),
       knowsAbout,
+      email: emailValue || undefined,
       sameAs: [CONFIG.instagram, CONFIG.github, CONFIG.linkedin].filter(isHttps)
     });
   }
@@ -1118,11 +1143,18 @@
     const messageInput = $('#contactMessage');
     const name = nameInput.value.trim();
     const message = messageInput.value.trim();
+    const consentInput = $('#contactConsent');
     setInvalid(nameInput, !name);
     setInvalid(messageInput, !message);
+    setInvalid(consentInput, !consentInput.checked);
     if (!name || !message) {
       setStatus(t('contact.fill'), true);
       (!name ? nameInput : messageInput).focus();
+      return;
+    }
+    if (!consentInput.checked) {
+      setStatus(t('contact.consentError'), true);
+      consentInput.focus();
       return;
     }
     const text = t('contact.text', { name, message });
@@ -1141,7 +1173,7 @@
     const groups = [
       '.section__head p', '.about__main > p', '.facts > div', '.about__side > h3', '.timeline > li',
       '.skill-group', '.skill-panel', '.method__intro p', '.step', '.lab__intro p', '.lab__panel',
-      '.contact__main > p', '.contact__main form', '.contact__side > *', '.channel'
+      '.contact__main > p', '.contact__main form', '.contact__side > *', '.channel', '.cv__top', '.cv-block'
     ];
     groups.forEach((selector) => {
       $$(selector).forEach((element, index) => {
@@ -1431,7 +1463,7 @@
     renderSocial();
     renderHeroExtras();
     renderTestimonials();
-    renderEducation();
+    renderCv();
     syncMarqueeToggle();
     COMMANDS = buildCommands();
   }

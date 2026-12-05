@@ -122,7 +122,7 @@ window.I18N = {
       'method.3.title': 'Guardo dados de verdade',
       'method.3.text': 'Agendamentos e clientes ficam em PostgreSQL ou Supabase, com painel protegido por senha, e não apenas em uma tela bonita.',
       'method.4.title': 'Entrego em fases pequenas',
-      'method.4.text': 'No Marcio Cars, cada fase só avança depois de aprovada e o estado do projeto fica registrado em um PROJECT_STATUS.md.',
+      'method.4.text': 'No projeto Marcio Soares Seminovos e Usados, cada fase só avança depois de aprovada e o estado do projeto fica registrado em um PROJECT_STATUS.md.',
       'method.5.title': 'Documento e publico',
       'method.5.text': 'Código no GitHub, README para quem chega de fora e deploy na Vercel.',
 
@@ -160,12 +160,13 @@ window.I18N = {
       'loan.error': 'Use um valor maior que zero, juros de 0 a 30% ao mês e prazo de 1 a 480 meses.',
 
       'contact.title': 'Vamos conversar sobre o seu projeto?',
-      'contact.lead': 'Escreva abaixo e a mensagem abre pronta no WhatsApp.',
+      'contact.lead': 'Escreva abaixo e a mensagem abre pronta no WhatsApp ou no e-mail.',
       'contact.name': 'Seu nome',
       'contact.message': 'O que você precisa?',
       'contact.submit': 'Enviar mensagem',
       'contact.side': 'Outros caminhos',
       'contact.fill': 'Preencha seu nome e a mensagem.',
+      'contact.openingWa': 'Abrindo o WhatsApp com a mensagem pronta.',
       'contact.openingMail': 'Abrindo o seu aplicativo de e-mail.',
       'contact.noChannel': 'Nenhum canal de contato foi configurado ainda.',
       'contact.mailSubject': 'Contato pelo portfólio',
@@ -186,9 +187,6 @@ window.I18N = {
 
       'hero.ctaTalk': 'Falar comigo',
       'hero.ctaCv': 'Ver meu currículo',
-      'cv.cardTitle': 'Quer conhecer melhor a minha trajetória?',
-      'cv.cardText': 'Minha trajetória, formação e cursos reunidos em um PDF. Dê uma olhada quando quiser.',
-      'cv.cardBtn': 'Dar uma olhada no meu currículo',
       'marquee.pause': 'Pausar a faixa de tecnologias',
       'marquee.play': 'Retomar a faixa de tecnologias',
       'kind.client': 'Projeto de cliente',
@@ -208,7 +206,6 @@ window.I18N = {
       'skill.i18n': 'Internacionalização',
       'testimonials.title': 'O que dizem sobre o meu trabalho',
       'testimonials.lead': 'Depoimentos de clientes e colegas.',
-      'education.title': 'Formação e cursos',
       'cv.channel': 'Currículo (PDF)',
       'dlg.access': 'Acessar projeto',
       'dlg.accessNote': 'Acesso por demonstração agendada',
@@ -222,6 +219,21 @@ window.I18N = {
       'access.close': 'Fechar',
       'access.waText': 'Olá, Gabriel! Vi o projeto {title} no seu portfólio e gostaria de agendar uma demonstração.',
       'access.mailSubject': 'Demonstração do projeto {title}',
+      'nav.cv': 'Currículo',
+      'cv.title': 'Currículo',
+      'cv.lead': 'O resumo do meu currículo. A versão completa está no PDF.',
+      'cv.open': 'Abrir PDF',
+      'cv.download': 'Baixar PDF',
+      'cv.summary': 'Resumo profissional',
+      'cv.skills': 'Competências técnicas',
+      'cv.experience': 'Experiência profissional',
+      'cv.education': 'Formação',
+      'cv.courses': 'Cursos',
+      'cv.languages': 'Idiomas',
+      'contact.consentText': 'Concordo que meu nome e minha mensagem sejam usados apenas para esta conversa.',
+      'contact.consentLink': 'Política de privacidade',
+      'contact.consentError': 'Marque a caixa de concordância para continuar.',
+      'footer.legal': 'Privacidade e termos',
       'cmdk.aria': 'Busca rápida',
       'cmdk.placeholder': 'Buscar seção, projeto ou ajuste de design',
       'cmdk.results': 'Resultados',
@@ -350,7 +362,7 @@ window.I18N = {
       'method.3.title': 'I store real data',
       'method.3.text': 'Bookings and clients live in PostgreSQL or Supabase, with a password-protected panel, not just a pretty screen.',
       'method.4.title': 'I deliver in small phases',
-      'method.4.text': 'On Marcio Cars, each phase only moves forward once approved, and the project status is recorded in a PROJECT_STATUS.md file.',
+      'method.4.text': 'On the Marcio Soares Seminovos e Usados project, each phase only moves forward once approved, and the project status is recorded in a PROJECT_STATUS.md file.',
       'method.5.title': 'I document and publish',
       'method.5.text': 'Code on GitHub, a README for newcomers and deployment on Vercel.',
 
@@ -415,9 +427,6 @@ window.I18N = {
 
       'hero.ctaTalk': 'Talk to me',
       'hero.ctaCv': 'See my resume',
-      'cv.cardTitle': 'Want to know more about my background?',
-      'cv.cardText': 'My background, education and courses in a single PDF. Take a look whenever you like.',
-      'cv.cardBtn': 'Take a look at my resume',
       'marquee.pause': 'Pause the technology strip',
       'marquee.play': 'Resume the technology strip',
       'kind.client': 'Client project',
@@ -437,7 +446,6 @@ window.I18N = {
       'skill.i18n': 'Internationalization',
       'testimonials.title': 'What people say about my work',
       'testimonials.lead': 'Words from clients and colleagues.',
-      'education.title': 'Education and courses',
       'cv.channel': 'Resume (PDF)',
       'dlg.access': 'Open project',
       'dlg.accessNote': 'Access by scheduled demo',
@@ -451,6 +459,21 @@ window.I18N = {
       'access.close': 'Close',
       'access.waText': 'Hello, Gabriel! I saw the {title} project in your portfolio and would like to book a demo.',
       'access.mailSubject': 'Demo of the {title} project',
+      'nav.cv': 'Resume',
+      'cv.title': 'Resume',
+      'cv.lead': 'A summary of my resume. The full version is in the PDF.',
+      'cv.open': 'Open PDF',
+      'cv.download': 'Download PDF',
+      'cv.summary': 'Professional summary',
+      'cv.skills': 'Technical skills',
+      'cv.experience': 'Professional experience',
+      'cv.education': 'Education',
+      'cv.courses': 'Courses',
+      'cv.languages': 'Languages',
+      'contact.consentText': 'I agree that my name and message are used only for this conversation.',
+      'contact.consentLink': 'Privacy policy',
+      'contact.consentError': 'Please tick the agreement box to continue.',
+      'footer.legal': 'Privacy and terms',
       'cmdk.aria': 'Quick search',
       'cmdk.placeholder': 'Search a section, project or design setting',
       'cmdk.results': 'Results',
@@ -579,7 +602,7 @@ window.I18N = {
       'method.3.title': 'Guardo datos reales',
       'method.3.text': 'Las reservas y los clientes quedan en PostgreSQL o Supabase, con un panel protegido por contraseña, y no solo en una pantalla bonita.',
       'method.4.title': 'Entrego en fases pequeñas',
-      'method.4.text': 'En Marcio Cars, cada fase solo avanza después de aprobada y el estado del proyecto queda registrado en un PROJECT_STATUS.md.',
+      'method.4.text': 'En el proyecto Marcio Soares Seminovos e Usados, cada fase solo avanza después de aprobada y el estado del proyecto queda registrado en un PROJECT_STATUS.md.',
       'method.5.title': 'Documento y publico',
       'method.5.text': 'Código en GitHub, README para quien llega de afuera y despliegue en Vercel.',
 
@@ -644,9 +667,6 @@ window.I18N = {
 
       'hero.ctaTalk': 'Hablar conmigo',
       'hero.ctaCv': 'Ver mi currículum',
-      'cv.cardTitle': '¿Quieres conocer mejor mi trayectoria?',
-      'cv.cardText': 'Mi trayectoria, formación y cursos reunidos en un PDF. Échale un vistazo cuando quieras.',
-      'cv.cardBtn': 'Echa un vistazo a mi currículum',
       'marquee.pause': 'Pausar la franja de tecnologías',
       'marquee.play': 'Reanudar la franja de tecnologías',
       'kind.client': 'Proyecto de cliente',
@@ -666,7 +686,6 @@ window.I18N = {
       'skill.i18n': 'Internacionalización',
       'testimonials.title': 'Lo que dicen de mi trabajo',
       'testimonials.lead': 'Testimonios de clientes y colegas.',
-      'education.title': 'Formación y cursos',
       'cv.channel': 'Currículum (PDF)',
       'dlg.access': 'Acceder al proyecto',
       'dlg.accessNote': 'Acceso por demostración agendada',
@@ -680,6 +699,21 @@ window.I18N = {
       'access.close': 'Cerrar',
       'access.waText': '¡Hola, Gabriel! Vi el proyecto {title} en tu portafolio y me gustaría agendar una demostración.',
       'access.mailSubject': 'Demostración del proyecto {title}',
+      'nav.cv': 'Currículum',
+      'cv.title': 'Currículum',
+      'cv.lead': 'Un resumen de mi currículum. La versión completa está en el PDF.',
+      'cv.open': 'Abrir PDF',
+      'cv.download': 'Descargar PDF',
+      'cv.summary': 'Resumen profesional',
+      'cv.skills': 'Competencias técnicas',
+      'cv.experience': 'Experiencia profesional',
+      'cv.education': 'Formación',
+      'cv.courses': 'Cursos',
+      'cv.languages': 'Idiomas',
+      'contact.consentText': 'Acepto que mi nombre y mi mensaje se usen solo para esta conversación.',
+      'contact.consentLink': 'Política de privacidad',
+      'contact.consentError': 'Marca la casilla de conformidad para continuar.',
+      'footer.legal': 'Privacidad y términos',
       'cmdk.aria': 'Búsqueda rápida',
       'cmdk.placeholder': 'Buscar sección, proyecto o ajuste de diseño',
       'cmdk.results': 'Resultados',
@@ -695,11 +729,203 @@ window.I18N = {
     }
   },
 
+  cv: {
+    pt: {
+      role: 'Desenvolvedor Full Stack Júnior | Foco em Front-end',
+      summary: 'Desenvolvedor web com experiência em projetos independentes, de sites responsivos a aplicações com banco de dados. Atua principalmente no front-end com JavaScript e Next.js e também desenvolve APIs para integrar as interfaces ao back-end.',
+      skills: [
+        { label: 'Front-end', items: ['HTML5', 'CSS3', 'JavaScript', 'Next.js'] },
+        { label: 'Back-end', items: ['Node.js', 'Python', 'APIs REST'] },
+        { label: 'Banco de dados', items: ['PostgreSQL', 'Operações CRUD'] },
+        { label: 'Ferramentas', items: ['Git', 'GitHub', 'Visual Studio Code'] }
+      ],
+      job: {
+        title: 'Projetos independentes',
+        role: 'Desenvolvedor web',
+        bullets: [
+          'Desenvolvi interfaces responsivas para sites e aplicações web, incluindo projetos para propostas comerciais.',
+          'Implementei funcionalidades de back-end com Node.js e conectei as aplicações ao PostgreSQL.',
+          'Criei e integrei APIs para cadastrar, consultar, editar e excluir registros pela interface.'
+        ]
+      },
+      education: [{ title: 'Ensino médio', org: 'Colégio Salesiano Dom Bosco' }],
+      courses: [
+        { title: 'Lógica de Programação', org: 'Curso em Vídeo' },
+        { title: 'HTML5 e CSS3', org: 'Curso em Vídeo' },
+        { title: 'JavaScript', org: 'Curso em Vídeo' },
+        { title: 'Python 3', org: 'Curso em Vídeo' },
+        { title: 'Missão Programação com IA do ZERO', org: 'DevClub' }
+      ],
+      languages: [
+        { name: 'Português', level: 'Nativo' },
+        { name: 'Espanhol', level: 'Fluente' },
+        { name: 'Inglês', level: 'Intermediário' }
+      ]
+    },
+    en: {
+      role: 'Junior Full Stack Developer | Front-end Focus',
+      summary: 'Web developer with experience in independent projects, from responsive websites to applications with a database. Works mainly on the front-end with JavaScript and Next.js and also builds APIs to connect the interfaces to the back-end.',
+      skills: [
+        { label: 'Front-end', items: ['HTML5', 'CSS3', 'JavaScript', 'Next.js'] },
+        { label: 'Back-end', items: ['Node.js', 'Python', 'REST APIs'] },
+        { label: 'Databases', items: ['PostgreSQL', 'CRUD operations'] },
+        { label: 'Tools', items: ['Git', 'GitHub', 'Visual Studio Code'] }
+      ],
+      job: {
+        title: 'Independent projects',
+        role: 'Web developer',
+        bullets: [
+          'Built responsive interfaces for websites and web applications, including projects for commercial proposals.',
+          'Implemented back-end features with Node.js and connected the applications to PostgreSQL.',
+          'Created and integrated APIs to register, query, edit and delete records from the interface.'
+        ]
+      },
+      education: [{ title: 'High school', org: 'Colégio Salesiano Dom Bosco' }],
+      courses: [
+        { title: 'Programming Logic', org: 'Curso em Vídeo' },
+        { title: 'HTML5 and CSS3', org: 'Curso em Vídeo' },
+        { title: 'JavaScript', org: 'Curso em Vídeo' },
+        { title: 'Python 3', org: 'Curso em Vídeo' },
+        { title: 'Missão Programação com IA do ZERO', org: 'DevClub' }
+      ],
+      languages: [
+        { name: 'Portuguese', level: 'Native' },
+        { name: 'Spanish', level: 'Fluent' },
+        { name: 'English', level: 'Intermediate' }
+      ]
+    },
+    es: {
+      role: 'Desarrollador Full Stack Junior | Enfoque en Front-end',
+      summary: 'Desarrollador web con experiencia en proyectos independientes, desde sitios responsivos hasta aplicaciones con base de datos. Trabaja principalmente en el front-end con JavaScript y Next.js y también desarrolla APIs para integrar las interfaces con el back-end.',
+      skills: [
+        { label: 'Front-end', items: ['HTML5', 'CSS3', 'JavaScript', 'Next.js'] },
+        { label: 'Back-end', items: ['Node.js', 'Python', 'APIs REST'] },
+        { label: 'Base de datos', items: ['PostgreSQL', 'Operaciones CRUD'] },
+        { label: 'Herramientas', items: ['Git', 'GitHub', 'Visual Studio Code'] }
+      ],
+      job: {
+        title: 'Proyectos independientes',
+        role: 'Desarrollador web',
+        bullets: [
+          'Desarrollé interfaces responsivas para sitios y aplicaciones web, incluyendo proyectos para propuestas comerciales.',
+          'Implementé funcionalidades de back-end con Node.js y conecté las aplicaciones a PostgreSQL.',
+          'Creé e integré APIs para registrar, consultar, editar y eliminar registros desde la interfaz.'
+        ]
+      },
+      education: [{ title: 'Enseñanza media', org: 'Colégio Salesiano Dom Bosco' }],
+      courses: [
+        { title: 'Lógica de Programación', org: 'Curso em Vídeo' },
+        { title: 'HTML5 y CSS3', org: 'Curso em Vídeo' },
+        { title: 'JavaScript', org: 'Curso em Vídeo' },
+        { title: 'Python 3', org: 'Curso em Vídeo' },
+        { title: 'Missão Programação com IA do ZERO', org: 'DevClub' }
+      ],
+      languages: [
+        { name: 'Portugués', level: 'Nativo' },
+        { name: 'Español', level: 'Fluido' },
+        { name: 'Inglés', level: 'Intermedio' }
+      ]
+    }
+  },
+
+  legal: {
+    pt: {
+      docTitle: 'Privacidade, cookies e termos | Gabriel Vidal',
+      back: 'Voltar ao portfólio',
+      title: 'Privacidade, cookies e termos',
+      updated: 'Atualizado em dezembro de 2026.',
+      intro: 'Esta página explica, de forma direta, como este portfólio trata dados pessoais e quais regras valem para o seu uso. Ela segue a Lei Geral de Proteção de Dados (Lei nº 13.709/2018).',
+      sections: [
+        { h: 'Quem é o responsável', p: ['O responsável por este site é Gabriel Vidal, desenvolvedor web, de Salvador, BA, Brasil. {cnpj}Contato para assuntos de privacidade: {email}.'] },
+        { h: 'Que dados são tratados', p: [
+          'Formulário de contato: você informa seu nome e uma mensagem. Esses dados não são enviados a nenhum servidor deste site e não ficam guardados aqui. Servem apenas para montar a mensagem que se abre no seu WhatsApp ou no seu aplicativo de e-mail. O envio só acontece se você confirmar nesse aplicativo.',
+          'Preferências de tema e idioma: ficam guardadas no seu próprio navegador, para o site lembrar da sua escolha. Elas não identificam você e não são enviadas a ninguém.',
+          'Este site não usa ferramentas de análise de audiência, publicidade nem rastreamento.'
+        ] },
+        { h: 'Finalidade e base legal', p: ['O tratamento do formulário se baseia no seu consentimento, dado ao marcar a caixa de concordância, e tem uma única finalidade: permitir que eu responda ao seu contato. Os dados guardados no navegador servem apenas para o funcionamento do site, conforme a sua preferência.'] },
+        { h: 'Cookies', p: ['Este site não usa cookies e, por isso, não exibe aviso de cookies. Para lembrar tema e idioma, usa o armazenamento local do navegador, que você pode apagar a qualquer momento nas configurações do navegador.'] },
+        { h: 'Serviços de terceiros', p: [
+          'Fontes: ao abrir o site, o seu navegador pede os arquivos de fonte ao Google Fonts, e o Google pode receber o seu endereço IP e dados técnicos do navegador. Consulte a política de privacidade do Google.',
+          'Hospedagem: o site é hospedado na Vercel, que pode registrar dados técnicos de acesso, como o endereço IP, para operar e proteger o serviço.',
+          'Links externos: os links para WhatsApp, Instagram, LinkedIn, GitHub e para os projetos levam a serviços de terceiros, que têm políticas próprias.'
+        ] },
+        { h: 'Mensagens por WhatsApp ou e-mail', p: ['Se você me escrever, vou guardar a conversa pelo tempo necessário para responder, combinar um projeto e cumprir obrigações legais. Você pode pedir a exclusão a qualquer momento, pelo e-mail acima.'] },
+        { h: 'Seus direitos', p: ['Pela LGPD, você pode pedir a confirmação de que seus dados são tratados, acesso, correção, anonimização, eliminação, informação sobre compartilhamento e a revogação do consentimento. Escreva para {email} e eu responderei em prazo razoável.'] },
+        { h: 'Termos de uso', p: [
+          'O conteúdo deste site tem caráter informativo e apresenta o meu trabalho. O texto, o código e a identidade visual do site pertencem a Gabriel Vidal. Nomes, marcas e logotipos de terceiros citados pertencem aos respectivos titulares, e a citação não indica parceria nem endosso.',
+          'As imagens de capa dos projetos são ilustrações geradas a partir da identidade de cada projeto e não são capturas de tela, salvo quando indicado. Faço o possível para manter as informações corretas, mas elas podem mudar sem aviso.'
+        ] },
+        { h: 'Reembolso e contratação', p: ['Este site não vende produtos nem serviços online e não processa pagamentos. Por isso não há política de reembolso aqui. As condições de cada trabalho são combinadas por escrito, diretamente comigo, antes do início do projeto.'] },
+        { h: 'Alterações e lei aplicável', p: ['Posso atualizar esta página quando o site mudar. A data de atualização fica no topo. Este documento é regido pelas leis do Brasil.'] }
+      ]
+    },
+    en: {
+      docTitle: 'Privacy, cookies and terms | Gabriel Vidal',
+      back: 'Back to the portfolio',
+      title: 'Privacy, cookies and terms',
+      updated: 'Updated in December 2026.',
+      intro: 'This page explains, in plain terms, how this portfolio handles personal data and which rules apply to its use. It follows the Brazilian General Data Protection Law (Law No. 13,709/2018).',
+      sections: [
+        { h: 'Who is responsible', p: ['The person responsible for this site is Gabriel Vidal, a web developer from Salvador, BA, Brazil. {cnpj}Contact for privacy matters: {email}.'] },
+        { h: 'What data is handled', p: [
+          'Contact form: you enter your name and a message. This data is not sent to any server of this site and is not stored here. It is only used to build the message that opens in your WhatsApp or email app. Nothing is sent unless you confirm it in that app.',
+          'Theme and language preferences: they are saved in your own browser so the site remembers your choice. They do not identify you and are not sent to anyone.',
+          'This site does not use audience analytics, advertising or tracking tools.'
+        ] },
+        { h: 'Purpose and legal basis', p: ['Handling the form is based on your consent, given by ticking the agreement box, and has a single purpose: allowing me to answer your message. Data kept in the browser is used only to make the site work as you prefer.'] },
+        { h: 'Cookies', p: ['This site does not use cookies and therefore shows no cookie notice. To remember theme and language it uses the browser local storage, which you can clear at any time in your browser settings.'] },
+        { h: 'Third-party services', p: [
+          'Fonts: when the site opens, your browser requests font files from Google Fonts, and Google may receive your IP address and technical browser data. See Google’s privacy policy.',
+          'Hosting: the site is hosted on Vercel, which may record technical access data, such as the IP address, to operate and protect the service.',
+          'External links: the links to WhatsApp, Instagram, LinkedIn, GitHub and to the projects lead to third-party services, which have their own policies.'
+        ] },
+        { h: 'Messages by WhatsApp or email', p: ['If you write to me, I will keep the conversation for as long as needed to reply, agree on a project and meet legal obligations. You can ask for deletion at any time at the email above.'] },
+        { h: 'Your rights', p: ['Under the LGPD you may ask for confirmation that your data is handled, access, correction, anonymization, deletion, information about sharing, and withdrawal of consent. Write to {email} and I will reply within a reasonable time.'] },
+        { h: 'Terms of use', p: [
+          'The content of this site is informational and presents my work. The text, code and visual identity of the site belong to Gabriel Vidal. Third-party names, brands and logos mentioned belong to their respective owners, and mentioning them does not imply partnership or endorsement.',
+          'The project cover images are illustrations generated from each project’s identity and are not screenshots, unless indicated. I try to keep the information accurate, but it may change without notice.'
+        ] },
+        { h: 'Refunds and hiring', p: ['This site does not sell products or services online and does not process payments, so there is no refund policy here. The terms of each job are agreed in writing, directly with me, before a project starts.'] },
+        { h: 'Changes and governing law', p: ['I may update this page when the site changes. The update date is shown at the top. This document is governed by the laws of Brazil.'] }
+      ]
+    },
+    es: {
+      docTitle: 'Privacidad, cookies y términos | Gabriel Vidal',
+      back: 'Volver al portafolio',
+      title: 'Privacidad, cookies y términos',
+      updated: 'Actualizado en diciembre de 2026.',
+      intro: 'Esta página explica, de forma directa, cómo este portafolio trata los datos personales y qué reglas rigen su uso. Sigue la Ley General de Protección de Datos de Brasil (Ley n.º 13.709/2018).',
+      sections: [
+        { h: 'Quién es el responsable', p: ['El responsable de este sitio es Gabriel Vidal, desarrollador web, de Salvador, BA, Brasil. {cnpj}Contacto para asuntos de privacidad: {email}.'] },
+        { h: 'Qué datos se tratan', p: [
+          'Formulario de contacto: informas tu nombre y un mensaje. Estos datos no se envían a ningún servidor de este sitio y no quedan guardados aquí. Solo sirven para armar el mensaje que se abre en tu WhatsApp o en tu aplicación de correo. El envío solo ocurre si lo confirmas en esa aplicación.',
+          'Preferencias de tema e idioma: se guardan en tu propio navegador, para que el sitio recuerde tu elección. No te identifican y no se envían a nadie.',
+          'Este sitio no usa herramientas de análisis de audiencia, publicidad ni rastreo.'
+        ] },
+        { h: 'Finalidad y base legal', p: ['El tratamiento del formulario se basa en tu consentimiento, dado al marcar la casilla de conformidad, y tiene una única finalidad: permitir que yo responda a tu contacto. Los datos guardados en el navegador sirven solo para que el sitio funcione según tu preferencia.'] },
+        { h: 'Cookies', p: ['Este sitio no usa cookies y, por eso, no muestra aviso de cookies. Para recordar tema e idioma usa el almacenamiento local del navegador, que puedes borrar en cualquier momento desde la configuración del navegador.'] },
+        { h: 'Servicios de terceros', p: [
+          'Fuentes: al abrir el sitio, tu navegador solicita los archivos de fuente a Google Fonts, y Google puede recibir tu dirección IP y datos técnicos del navegador. Consulta la política de privacidad de Google.',
+          'Alojamiento: el sitio está alojado en Vercel, que puede registrar datos técnicos de acceso, como la dirección IP, para operar y proteger el servicio.',
+          'Enlaces externos: los enlaces a WhatsApp, Instagram, LinkedIn, GitHub y a los proyectos llevan a servicios de terceros, que tienen políticas propias.'
+        ] },
+        { h: 'Mensajes por WhatsApp o correo', p: ['Si me escribes, guardaré la conversación el tiempo necesario para responder, acordar un proyecto y cumplir obligaciones legales. Puedes pedir la eliminación en cualquier momento, en el correo indicado arriba.'] },
+        { h: 'Tus derechos', p: ['Según la LGPD, puedes pedir la confirmación de que tus datos se tratan, acceso, corrección, anonimización, eliminación, información sobre el uso compartido y la revocación del consentimiento. Escribe a {email} y responderé en un plazo razonable.'] },
+        { h: 'Términos de uso', p: [
+          'El contenido de este sitio es informativo y presenta mi trabajo. El texto, el código y la identidad visual del sitio pertenecen a Gabriel Vidal. Los nombres, marcas y logotipos de terceros citados pertenecen a sus respectivos titulares, y la mención no indica alianza ni respaldo.',
+          'Las imágenes de portada de los proyectos son ilustraciones generadas a partir de la identidad de cada proyecto y no son capturas de pantalla, salvo cuando se indique. Hago lo posible por mantener la información correcta, pero puede cambiar sin aviso.'
+        ] },
+        { h: 'Reembolso y contratación', p: ['Este sitio no vende productos ni servicios en línea y no procesa pagos. Por eso no hay política de reembolso aquí. Las condiciones de cada trabajo se acuerdan por escrito, directamente conmigo, antes de iniciar el proyecto.'] },
+        { h: 'Cambios y ley aplicable', p: ['Puedo actualizar esta página cuando el sitio cambie. La fecha de actualización aparece arriba. Este documento se rige por las leyes de Brasil.'] }
+      ]
+    }
+  },
+
   projects: {
     pt: {
       'marcio-cars': {
-        title: 'Marcio Cars',
-        summary: 'Plataforma web para uma revenda de carros usados: catálogo, painel administrativo e assistente de vendas.',
+        title: 'Marcio Soares Seminovos e Usados',
+        summary: 'Plataforma web para uma revenda de carros usados: catálogo de veículos e painel administrativo.',
         story: 'Parti de um site feito no Lovable e o reconstruí em Next.js para ganhar painel administrativo e banco de dados. O trabalho avança em fases pequenas: cada fase só segue depois de aprovada, e um arquivo PROJECT_STATUS.md registra o estado do projeto.',
         challenge: 'Reconstruir um site existente sem perder o que já funcionava e, ao mesmo tempo, acrescentar painel administrativo, banco de dados e um assistente de vendas, tudo em fases pequenas e aprovadas.',
         done: [
@@ -708,7 +934,8 @@ window.I18N = {
           'Dados do veículo no padrão de anúncios da OLX: marca, modelo, ano, quilometragem, preço e cor',
           'Filtros, busca e ordenação na lista de veículos',
           'Botão flutuante de WhatsApp e animações de entrada',
-          'Atalhos por orçamento e por tipo na página inicial'
+          'Atalhos por orçamento e por tipo na página inicial',
+          'Site publicado na Vercel, com domínio próprio'
         ],
         next: []
       },
@@ -808,8 +1035,8 @@ window.I18N = {
 
     en: {
       'marcio-cars': {
-        title: 'Marcio Cars',
-        summary: 'Web platform for a used car dealership: catalog, admin panel and a sales assistant.',
+        title: 'Marcio Soares Seminovos e Usados',
+        summary: 'Web platform for a used car dealership: vehicle catalog and admin panel.',
         story: 'I started from a site built in Lovable and rebuilt it in Next.js to add an admin panel and a database. The work moves in small phases: each phase only continues once approved, and a PROJECT_STATUS.md file records the project state.',
         challenge: 'Rebuild an existing site without losing what already worked, while adding an admin panel, a database and a sales assistant, all in small approved phases.',
         done: [
@@ -818,7 +1045,8 @@ window.I18N = {
           'Vehicle data following the OLX listing format: make, model, year, mileage, price and color',
           'Filters, search and sorting on the vehicle list',
           'Floating WhatsApp button and entrance animations',
-          'Shortcuts by budget and by type on the home page'
+          'Shortcuts by budget and by type on the home page',
+          'Site published on Vercel, with its own domain'
         ],
         next: []
       },
@@ -918,8 +1146,8 @@ window.I18N = {
 
     es: {
       'marcio-cars': {
-        title: 'Marcio Cars',
-        summary: 'Plataforma web para una concesionaria de autos usados: catálogo, panel administrativo y asistente de ventas.',
+        title: 'Marcio Soares Seminovos e Usados',
+        summary: 'Plataforma web para una concesionaria de autos usados: catálogo de vehículos y panel administrativo.',
         story: 'Partí de un sitio hecho en Lovable y lo reconstruí en Next.js para ganar panel administrativo y base de datos. El trabajo avanza en fases pequeñas: cada fase solo sigue después de aprobada, y un archivo PROJECT_STATUS.md registra el estado del proyecto.',
         challenge: 'Reconstruir un sitio existente sin perder lo que ya funcionaba y, al mismo tiempo, agregar panel administrativo, base de datos y un asistente de ventas, todo en fases pequeñas y aprobadas.',
         done: [
@@ -928,7 +1156,8 @@ window.I18N = {
           'Datos del vehículo en el formato de anuncios de OLX: marca, modelo, año, kilometraje, precio y color',
           'Filtros, búsqueda y orden en la lista de vehículos',
           'Botón flotante de WhatsApp y animaciones de entrada',
-          'Atajos por presupuesto y por tipo en la página de inicio'
+          'Atajos por presupuesto y por tipo en la página de inicio',
+          'Sitio publicado en Vercel, con dominio propio'
         ],
         next: []
       },

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacidade, cookies e termos | Gabriel Vidal</title>
+  <meta name="theme-color" content="#1c1917">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%231c1917'/%3E%3Ctext x='32' y='44' font-size='36' font-family='Georgia,serif' font-weight='700' text-anchor='middle' fill='%23f0a93e'%3EG%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Hanken+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script>
+    (function () {
+      var d = document.documentElement;
+      var theme = null, dark = false;
+      try { dark = matchMedia('(prefers-color-scheme: dark)').matches; } catch (e) {}
+      try { theme = localStorage.getItem('portfolio-theme'); } catch (e) {}
+      d.dataset.theme = theme === 'light' || theme === 'dark' ? theme : (dark ? 'dark' : 'light');
+      d.dataset.motion = 'off';
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip-link" id="skipLink" href="#main">Pular para o conteúdo</a>
+
+  <header class="site-header">
+    <div class="container site-header__bar">
+      <a class="brand" id="brandLink" href="index.html" aria-label="Gabriel Vidal">
+        <span class="brand__mark" aria-hidden="true">G</span>
+        <span class="brand__name">Gabriel Vidal</span>
+      </a>
+      <div class="site-header__actions">
+        <div class="lang" id="langSwitch" role="group" aria-label="Idioma">
+          <button type="button" data-lang="pt" lang="pt-BR" title="Português" aria-pressed="true">PT</button>
+          <button type="button" data-lang="en" lang="en" title="English" aria-pressed="false">EN</button>
+          <button type="button" data-lang="es" lang="es" title="Español" aria-pressed="false">ES</button>
+        </div>
+        <button class="icon-btn" id="themeToggle" type="button" aria-label="Alternar entre tema claro e escuro">
+          <svg class="icon icon--sun" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+          <svg class="icon icon--moon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="container legal" id="legalRoot"></div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <p id="footerText"></p>
+      <a id="footerBack" href="index.html">Voltar ao portfólio</a>
+    </div>
+  </footer>
+
+  <script src="i18n.js"></script>
+  <script src="config.js"></script>
+  <script src="legal.js"></script>
+</body>
+</html>
