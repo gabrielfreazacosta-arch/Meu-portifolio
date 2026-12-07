@@ -17,7 +17,7 @@
       palette: { bg: '#27303a', surface: '#3a4552', accent: '#e0a458', ink: '#f2ede4' },
       cover: 'cars',
       image: '',
-      links: { repo: '', live: '' }
+      links: { repo: '', live: 'https://marciosoarescarros.vercel.app/' }
     },
     {
       id: 'ls-beauty',
@@ -58,6 +58,20 @@
       stack: ['HTML', 'CSS', 'JavaScript', 'Node.js', 'PostgreSQL', 'brand-css'],
       palette: { bg: '#171717', surface: '#2a2a2a', accent: '#fafafa', ink: '#fafafa' },
       cover: 'barber',
+      image: '',
+      links: { repo: '', live: '' }
+    },
+    {
+      id: 'landing-sobrancelhas',
+      category: 'sites',
+      kind: 'client',
+      private: true,
+      role: 'front',
+      arch: [],
+      status: 'building',
+      stack: ['HTML', 'CSS', 'JavaScript', 'VS Code', 'mobile-first'],
+      palette: { bg: '#f3d9de', surface: '#fff4f5', accent: '#b4506e', ink: '#4a2a33' },
+      cover: 'site',
       image: '',
       links: { repo: '', live: '' }
     },
