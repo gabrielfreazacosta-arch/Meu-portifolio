@@ -1,5 +1,5 @@
 window.SITE_CONFIG = {
-  email: 'gabrielfreazacosta@gmail.com',
+  email: 'gabrielvidal.devba@gmail.com',
   whatsapp: '5571992565286',
   instagram: 'https://www.instagram.com/gabrielvidal2712/',
   github: 'https://github.com/gabrielfreazacosta-arch',

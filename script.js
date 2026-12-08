@@ -651,7 +651,6 @@
           ${block(t('dlg.challenge'), text.challenge)}
           ${arch}
           ${list(t('dlg.done'), text.done, 'checklist--done')}
-          ${list(t('dlg.pending'), text.next, 'checklist--next')}
         </div>
         <div class="dlg__side">
           <div><h3>${esc(t('dlg.stack'))}</h3><ul class="tags">${p.stack.map((s) => `<li>${esc(skillLabel(s))}</li>`).join('')}</ul></div>

@@ -60,7 +60,7 @@ window.I18N = {
       'tl.3.text': 'Atendimento direto ao cliente, gestão de agenda e de reputação de perfil em plataforma, por conta própria.',
 
       'projects.title': 'Projetos',
-      'projects.lead': 'Trabalhos para clientes e projetos autorais, com o estado de cada um à vista. Abra um projeto para ver o que já funciona e o que ainda está em andamento.',
+      'projects.lead': 'Trabalhos para clientes e projetos autorais. Abra um projeto para ver o que já funciona.',
       'projects.filterLabel': 'Filtrar projetos por tipo',
       'projects.loading': 'Carregando projetos...',
       'projects.showing': 'Mostrando {n} de {total} projetos.',
@@ -85,8 +85,7 @@ window.I18N = {
       'dlg.close': 'Fechar projeto',
       'dlg.back': 'Voltar',
       'dlg.next': 'Próximo projeto',
-      'dlg.done': 'O que já funciona',
-      'dlg.pending': 'Em andamento ou planejado',
+      'dlg.done': 'O que já funciona:',
       'dlg.stack': 'Tecnologias',
       'dlg.repo': 'Ver código',
       'dlg.live': 'Abrir projeto',
@@ -300,7 +299,7 @@ window.I18N = {
       'tl.3.text': 'Direct client service, schedule management and profile reputation on a services platform, on my own.',
 
       'projects.title': 'Projects',
-      'projects.lead': 'Client work and personal projects, with the status of each one in plain sight. Open a project to see what already works and what is still in progress.',
+      'projects.lead': 'Client work and personal projects. Open a project to see what already works.',
       'projects.filterLabel': 'Filter projects by type',
       'projects.loading': 'Loading projects...',
       'projects.showing': 'Showing {n} of {total} projects.',
@@ -325,8 +324,7 @@ window.I18N = {
       'dlg.close': 'Close project',
       'dlg.back': 'Back',
       'dlg.next': 'Next project',
-      'dlg.done': 'What already works',
-      'dlg.pending': 'In progress or planned',
+      'dlg.done': 'What already works:',
       'dlg.stack': 'Technologies',
       'dlg.repo': 'View code',
       'dlg.live': 'Open project',
@@ -540,7 +538,7 @@ window.I18N = {
       'tl.3.text': 'Atención directa al cliente, gestión de agenda y de reputación de perfil en una plataforma, por cuenta propia.',
 
       'projects.title': 'Proyectos',
-      'projects.lead': 'Trabajos para clientes y proyectos propios, con el estado de cada uno a la vista. Abre un proyecto para ver lo que ya funciona y lo que sigue en desarrollo.',
+      'projects.lead': 'Trabajos para clientes y proyectos propios. Abre un proyecto para ver lo que ya funciona.',
       'projects.filterLabel': 'Filtrar proyectos por tipo',
       'projects.loading': 'Cargando proyectos...',
       'projects.showing': 'Mostrando {n} de {total} proyectos.',
@@ -565,8 +563,7 @@ window.I18N = {
       'dlg.close': 'Cerrar proyecto',
       'dlg.back': 'Volver',
       'dlg.next': 'Siguiente proyecto',
-      'dlg.done': 'Lo que ya funciona',
-      'dlg.pending': 'En curso o planificado',
+      'dlg.done': 'Lo que ya funciona:',
       'dlg.stack': 'Tecnologías',
       'dlg.repo': 'Ver código',
       'dlg.live': 'Abrir proyecto',
@@ -937,8 +934,7 @@ window.I18N = {
           'Atalhos por orçamento e por tipo na página inicial',
           'Assistente de vendas em modo demonstração, sem custo de API',
           'Site publicado na Vercel, com domínio próprio'
-        ],
-        next: []
+        ]
       },
       'ls-beauty': {
         title: 'LS Beauty',
@@ -948,11 +944,6 @@ window.I18N = {
         done: [
           'API independente em Node.js com Express, Prisma e PostgreSQL, com dados iniciais (seed) rodando localmente',
           'Projeto Next.js com TypeScript e Tailwind iniciado'
-        ],
-        next: [
-          'Variações de produto: o mesmo batom em várias cores, cada uma com estoque próprio',
-          'Carrinho lateral e carrossel com a ilustração da marca',
-          'Pagamento por Pix, dinheiro ou cartão e endereço de entrega'
         ]
       },
       'navegar': {
@@ -966,29 +957,21 @@ window.I18N = {
           'Interface em português, inglês e espanhol',
           'Banco de dados na nuvem com Supabase',
           'Código no GitHub e deploy na Vercel'
-        ],
-        next: []
+        ]
       },
       'ita-du-corte': {
         title: 'Ita du Corte',
         summary: 'Site de barbearia com serviços, curso profissional e agendamento salvo em banco de dados.',
         story: 'Segue a lógica do Studio B’Sant, com mais profundidade: back-end próprio e área de gestão. O CSS nasce da logo, um círculo preto e branco com o desenho de um homem de topete e barba.',
         challenge: 'Reunir em um só site o agendamento de cortes e as inscrições do curso, com dados salvos em banco e uma área de gestão para o dono.',
-        done: [],
-        next: [
-          'Agendamento salvo no banco, com nome e WhatsApp obrigatórios',
-          'Painel administrativo protegido por senha',
-          'Anúncio de turmas do curso de Barbeiro Profissional, com inscrições',
-          'Página de serviços e horários de funcionamento'
-        ]
+        done: []
       },
       'landing-sobrancelhas': {
         title: 'Landing page para designer de sobrancelhas',
         summary: 'Landing page para uma profissional de design de sobrancelhas que atende a domicílio, com agendamento online e galeria de trabalhos.',
         story: 'Parte da estrutura do Studio B’Sant e ganha mais recursos: agenda online integrada, carrossel e página de fotos dos trabalhos reais e um botão de WhatsApp só para dúvidas. É um projeto somente de front-end.',
         challenge: 'Aproveitar uma agenda online que já funciona, com lembretes automáticos, em um fluxo simples de agendamento pelo celular, sem back-end próprio, e mostrar os trabalhos reais em fotos.',
-        done: [],
-        next: [
+        done: [
           'Botão Agendar que leva à agenda online da profissional',
           'Carrossel de fotos e página de fotos dos trabalhos, com opção de ampliar',
           'Menu com horário de atendimento, local e botão Como chegar',
@@ -1006,8 +989,7 @@ window.I18N = {
           'Botão Como chegar que abre o Google Maps com o endereço',
           'Menu de dois traços que abre uma sanfona com dias, horários e endereço',
           'Arquivos separados de HTML, CSS e JavaScript'
-        ],
-        next: []
+        ]
       },
       'este-portfolio': {
         title: 'Este portfólio',
@@ -1022,8 +1004,7 @@ window.I18N = {
           'Busca rápida por teclado com atalho Ctrl K',
           'Efeitos ligados à rolagem e ao mouse, respeitando a preferência de movimento reduzido',
           'Foco visível e navegação por teclado'
-        ],
-        next: ['Prints e links reais dos projetos']
+        ]
       },
       'ct': {
         title: 'CT, Calcula Tudo',
@@ -1035,16 +1016,14 @@ window.I18N = {
           'Interface em verde e preto com acabamento cuidadoso',
           'Código no GitHub',
           'Publicado na Vercel'
-        ],
-        next: []
+        ]
       },
       'gasto-na-foto': {
         title: 'Gasto na Foto',
         summary: 'Tire uma foto do comprovante e a IA lê os valores e soma o total gasto.',
         story: 'Aplicativo em HTML, CSS e JavaScript que usa a IA do Puter.js para ler a imagem de um comprovante e transformar o que está nela em números somáveis.',
         challenge: 'Transformar a foto de um comprovante, que muda de formato de loja para loja, em valores que possam ser somados.',
-        done: ['Leitura de foto de comprovante por IA', 'Soma do total gasto'],
-        next: []
+        done: ['Leitura de foto de comprovante por IA', 'Soma do total gasto']
       }
     },
 
@@ -1063,8 +1042,7 @@ window.I18N = {
           'Shortcuts by budget and by type on the home page',
           'Sales assistant in demo mode, with no API cost',
           'Site published on Vercel, with its own domain'
-        ],
-        next: []
+        ]
       },
       'ls-beauty': {
         title: 'LS Beauty',
@@ -1074,11 +1052,6 @@ window.I18N = {
         done: [
           'Standalone API in Node.js with Express, Prisma and PostgreSQL, with seed data running locally',
           'Next.js project with TypeScript and Tailwind started'
-        ],
-        next: [
-          'Product variations: the same lipstick in several colors, each with its own stock',
-          'Side cart and carousel with the brand illustration',
-          'Payment by Pix, cash or card and delivery address'
         ]
       },
       'navegar': {
@@ -1092,29 +1065,21 @@ window.I18N = {
           'Interface in Portuguese, English and Spanish',
           'Cloud database with Supabase',
           'Code on GitHub and deployment on Vercel'
-        ],
-        next: []
+        ]
       },
       'ita-du-corte': {
         title: 'Ita du Corte',
         summary: 'Barbershop website with services, a professional course and bookings saved in a database.',
         story: 'It follows the logic of Studio B’Sant, with more depth: its own back-end and a management area. The CSS comes from the logo, a black and white circle with the drawing of a man with a quiff and a beard.',
         challenge: 'Bring haircut bookings and course enrollments into a single site, with data saved in a database and a management area for the owner.',
-        done: [],
-        next: [
-          'Bookings saved in the database, with name and WhatsApp required',
-          'Password-protected admin panel',
-          'Announcements for Professional Barber course classes, with enrollments',
-          'Services page and opening hours'
-        ]
+        done: []
       },
       'landing-sobrancelhas': {
         title: 'Landing page for an eyebrow designer',
         summary: 'Landing page for an eyebrow design professional who works at the client’s home, with online booking and a gallery of her work.',
         story: 'It starts from the Studio B’Sant structure and adds more features: integrated online scheduling, a carousel and a photo page of real work, and a WhatsApp button just for questions. It is a front-end only project.',
         challenge: 'Reuse an online schedule that already works, with automatic reminders, in a simple booking flow on mobile, without a back-end of its own, and show real work in photos.',
-        done: [],
-        next: [
+        done: [
           'Book button that leads to the professional’s online schedule',
           'Photo carousel and a photo page of the work, with zoom',
           'Menu with opening hours, location and a How to get there button',
@@ -1132,8 +1097,7 @@ window.I18N = {
           'A How to get there button that opens Google Maps with the address',
           'Two-line menu that opens an accordion with days, hours and address',
           'Separate HTML, CSS and JavaScript files'
-        ],
-        next: []
+        ]
       },
       'este-portfolio': {
         title: 'This portfolio',
@@ -1148,8 +1112,7 @@ window.I18N = {
           'Quick keyboard search with the Ctrl K shortcut',
           'Scroll and mouse effects, respecting the reduced motion preference',
           'Visible focus and keyboard navigation'
-        ],
-        next: ['Real screenshots and links for the projects']
+        ]
       },
       'ct': {
         title: 'CT, Calcula Tudo',
@@ -1161,16 +1124,14 @@ window.I18N = {
           'Green and black interface with careful finishing',
           'Code on GitHub',
           'Published on Vercel'
-        ],
-        next: []
+        ]
       },
       'gasto-na-foto': {
         title: 'Gasto na Foto',
         summary: 'Take a photo of the receipt and the AI reads the amounts and adds up the total spent.',
         story: 'An app in HTML, CSS and JavaScript that uses Puter.js AI to read the image of a receipt and turn what is on it into numbers that can be added.',
         challenge: 'Turn a photo of a receipt, whose format changes from store to store, into amounts that can be added up.',
-        done: ['Receipt photo reading by AI', 'Sum of the total spent'],
-        next: []
+        done: ['Receipt photo reading by AI', 'Sum of the total spent']
       }
     },
 
@@ -1189,8 +1150,7 @@ window.I18N = {
           'Atajos por presupuesto y por tipo en la página de inicio',
           'Asistente de ventas en modo demostración, sin costo de API',
           'Sitio publicado en Vercel, con dominio propio'
-        ],
-        next: []
+        ]
       },
       'ls-beauty': {
         title: 'LS Beauty',
@@ -1200,11 +1160,6 @@ window.I18N = {
         done: [
           'API independiente en Node.js con Express, Prisma y PostgreSQL, con datos iniciales (seed) corriendo localmente',
           'Proyecto Next.js con TypeScript y Tailwind iniciado'
-        ],
-        next: [
-          'Variaciones de producto: el mismo labial en varios colores, cada uno con su propio stock',
-          'Carrito lateral y carrusel con la ilustración de la marca',
-          'Pago por Pix, efectivo o tarjeta y dirección de entrega'
         ]
       },
       'navegar': {
@@ -1218,29 +1173,21 @@ window.I18N = {
           'Interfaz en portugués, inglés y español',
           'Base de datos en la nube con Supabase',
           'Código en GitHub y despliegue en Vercel'
-        ],
-        next: []
+        ]
       },
       'ita-du-corte': {
         title: 'Ita du Corte',
         summary: 'Sitio de barbería con servicios, curso profesional y reservas guardadas en una base de datos.',
         story: 'Sigue la lógica de Studio B’Sant, con más profundidad: back-end propio y área de gestión. El CSS nace del logo, un círculo en blanco y negro con el dibujo de un hombre con tupé y barba.',
         challenge: 'Reunir en un solo sitio las reservas de cortes y las inscripciones del curso, con datos guardados en una base y un área de gestión para el dueño.',
-        done: [],
-        next: [
-          'Reservas guardadas en la base, con nombre y WhatsApp obligatorios',
-          'Panel administrativo protegido por contraseña',
-          'Anuncio de grupos del curso de Barbero Profesional, con inscripciones',
-          'Página de servicios y horarios de atención'
-        ]
+        done: []
       },
       'landing-sobrancelhas': {
         title: 'Landing page para diseñadora de cejas',
         summary: 'Landing page para una profesional de diseño de cejas que atiende a domicilio, con reserva en línea y galería de trabajos.',
         story: 'Parte de la estructura de Studio B’Sant y suma más recursos: agenda en línea integrada, carrusel y página de fotos de trabajos reales, y un botón de WhatsApp solo para consultas. Es un proyecto solo de front-end.',
         challenge: 'Aprovechar una agenda en línea que ya funciona, con recordatorios automáticos, en un flujo simple de reserva desde el celular, sin back-end propio, y mostrar los trabajos reales en fotos.',
-        done: [],
-        next: [
+        done: [
           'Botón Agendar que lleva a la agenda en línea de la profesional',
           'Carrusel de fotos y página de fotos de los trabajos, con opción de ampliar',
           'Menú con horario de atención, ubicación y botón Cómo llegar',
@@ -1258,8 +1205,7 @@ window.I18N = {
           'Botón Cómo llegar que abre Google Maps con la dirección',
           'Menú de dos líneas que abre un acordeón con días, horarios y dirección',
           'Archivos separados de HTML, CSS y JavaScript'
-        ],
-        next: []
+        ]
       },
       'este-portfolio': {
         title: 'Este portafolio',
@@ -1274,8 +1220,7 @@ window.I18N = {
           'Búsqueda rápida por teclado con atajo Ctrl K',
           'Efectos ligados al scroll y al mouse, respetando la preferencia de movimiento reducido',
           'Foco visible y navegación por teclado'
-        ],
-        next: ['Capturas y enlaces reales de los proyectos']
+        ]
       },
       'ct': {
         title: 'CT, Calcula Tudo',
@@ -1287,16 +1232,14 @@ window.I18N = {
           'Interfaz en verde y negro con acabado cuidadoso',
           'Código en GitHub',
           'Publicado en Vercel'
-        ],
-        next: []
+        ]
       },
       'gasto-na-foto': {
         title: 'Gasto na Foto',
         summary: 'Toma una foto del comprobante y la IA lee los valores y suma el total gastado.',
         story: 'Aplicación en HTML, CSS y JavaScript que usa la IA de Puter.js para leer la imagen de un comprobante y convertir lo que aparece en números sumables.',
         challenge: 'Convertir la foto de un comprobante, cuyo formato cambia de tienda a tienda, en valores que se puedan sumar.',
-        done: ['Lectura de foto de comprobante por IA', 'Suma del total gastado'],
-        next: []
+        done: ['Lectura de foto de comprobante por IA', 'Suma del total gastado']
       }
     }
   }
