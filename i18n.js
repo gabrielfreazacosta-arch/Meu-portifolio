@@ -745,7 +745,10 @@ window.I18N = {
           'Criei e integrei APIs para cadastrar, consultar, editar e excluir registros pela interface.'
         ]
       },
-      education: [{ title: 'Ensino médio', org: 'Colégio Salesiano Dom Bosco' }],
+      education: [
+        { title: 'Engenharia de Software (graduação)', org: 'FIAP', note: 'Início em fevereiro de 2027' },
+        { title: 'Ensino médio', org: 'Colégio Salesiano Dom Bosco' }
+      ],
       courses: [
         { title: 'Lógica de Programação', org: 'Curso em Vídeo' },
         { title: 'HTML5 e CSS3', org: 'Curso em Vídeo' },
@@ -777,7 +780,10 @@ window.I18N = {
           'Created and integrated APIs to register, query, edit and delete records from the interface.'
         ]
       },
-      education: [{ title: 'High school', org: 'Colégio Salesiano Dom Bosco' }],
+      education: [
+        { title: 'Software Engineering (bachelor’s degree)', org: 'FIAP', note: 'Starting February 2027' },
+        { title: 'High school', org: 'Colégio Salesiano Dom Bosco' }
+      ],
       courses: [
         { title: 'Programming Logic', org: 'Curso em Vídeo' },
         { title: 'HTML5 and CSS3', org: 'Curso em Vídeo' },
@@ -809,7 +815,10 @@ window.I18N = {
           'Creé e integré APIs para registrar, consultar, editar y eliminar registros desde la interfaz.'
         ]
       },
-      education: [{ title: 'Enseñanza media', org: 'Colégio Salesiano Dom Bosco' }],
+      education: [
+        { title: 'Ingeniería de Software (grado)', org: 'FIAP', note: 'Inicio en febrero de 2027' },
+        { title: 'Enseñanza media', org: 'Colégio Salesiano Dom Bosco' }
+      ],
       courses: [
         { title: 'Lógica de Programación', org: 'Curso em Vídeo' },
         { title: 'HTML5 y CSS3', org: 'Curso em Vídeo' },

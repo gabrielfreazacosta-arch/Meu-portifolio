@@ -1032,7 +1032,7 @@
     const skills = data.skills.map((group) =>
       `<div><dt>${esc(group.label)}</dt><dd><ul class="tags">${group.items.map((item) => `<li>${esc(item)}</li>`).join('')}</ul></dd></div>`).join('');
     const rows = (list) => list.map((item) =>
-      `<li><strong>${esc(item.title)}</strong><span>${esc(item.org)}</span></li>`).join('');
+      `<li><strong>${esc(item.title)}</strong><span>${esc(item.org)}</span>${item.note ? `<span class="cv-note">${esc(item.note)}</span>` : ''}</li>`).join('');
     body.innerHTML = `
       <div class="cv__top">
         <div class="cv__id">

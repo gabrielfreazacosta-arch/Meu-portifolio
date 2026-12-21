@@ -909,3 +909,4 @@ button.tile:hover { --ty: -3px; border-color: var(--accent); }
 }
 
 .sr-only { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
+.cv-list .cv-note { padding: 1px var(--s-3); border: 1px solid var(--accent); border-radius: var(--pill); color: var(--text); font-size: 0.75rem; font-weight: 600; }
