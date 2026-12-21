@@ -746,7 +746,7 @@ window.I18N = {
         ]
       },
       education: [
-        { title: 'Engenharia de Software (graduação)', org: 'FIAP', note: 'Início em fevereiro de 2027' },
+        { title: 'Engenharia de Software (graduação)', org: 'FIAP' },
         { title: 'Ensino médio', org: 'Colégio Salesiano Dom Bosco' }
       ],
       courses: [
@@ -781,7 +781,7 @@ window.I18N = {
         ]
       },
       education: [
-        { title: 'Software Engineering (bachelor’s degree)', org: 'FIAP', note: 'Starting February 2027' },
+        { title: 'Software Engineering (bachelor’s degree)', org: 'FIAP'},
         { title: 'High school', org: 'Colégio Salesiano Dom Bosco' }
       ],
       courses: [
@@ -816,7 +816,7 @@ window.I18N = {
         ]
       },
       education: [
-        { title: 'Ingeniería de Software (grado)', org: 'FIAP', note: 'Inicio en febrero de 2027' },
+        { title: 'Ingeniería de Software (grado)', org: 'FIAP' },
         { title: 'Enseñanza media', org: 'Colégio Salesiano Dom Bosco' }
       ],
       courses: [
