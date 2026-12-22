@@ -65,15 +65,15 @@
       id: 'landing-sobrancelhas',
       category: 'sites',
       kind: 'client',
-      private: true,
+      private: false,
       role: 'front',
       arch: [],
-      status: 'building',
+      status: 'functional',
       stack: ['HTML', 'CSS', 'JavaScript', 'VS Code', 'mobile-first'],
       palette: { bg: '#f3d9de', surface: '#fff4f5', accent: '#b4506e', ink: '#4a2a33' },
       cover: 'site',
       image: '',
-      links: { repo: '', live: '' }
+      links: { repo: '', live: 'https://chagassobrancelhas.vercel.app/' }
     },
     {
       id: 'studio-bsant',

@@ -34,7 +34,7 @@ window.I18N = {
       'hero.nowLabel': 'Construindo agora:',
       'hero.ctaProjects': 'Ver projetos',
       'hero.bento': 'Projetos em destaque',
-      'typed': ['uma landing page para uma designer de sobrancelhas', 'uma loja de cosméticos em Next.js', 'um sistema de agendamento para barbearia'],
+      'typed': ['uma loja de cosméticos em Next.js', 'um sistema de agendamento para barbearia'],
       'stats.projects': 'projetos',
       'stats.backend': 'com back-end',
       'stats.tech': 'tecnologias',
@@ -273,7 +273,7 @@ window.I18N = {
       'hero.nowLabel': 'Building now:',
       'hero.ctaProjects': 'See projects',
       'hero.bento': 'Featured projects',
-      'typed': ['a landing page for an eyebrow designer', 'a cosmetics store in Next.js', 'a booking system for a barbershop'],
+      'typed': ['a cosmetics store in Next.js', 'a booking system for a barbershop'],
       'stats.projects': 'projects',
       'stats.backend': 'with back-end',
       'stats.tech': 'technologies',
@@ -512,7 +512,7 @@ window.I18N = {
       'hero.nowLabel': 'Construyendo ahora:',
       'hero.ctaProjects': 'Ver proyectos',
       'hero.bento': 'Proyectos destacados',
-      'typed': ['una landing page para una diseñadora de cejas', 'una tienda de cosméticos en Next.js', 'un sistema de reservas para una barbería'],
+      'typed': ['una tienda de cosméticos en Next.js', 'un sistema de reservas para una barbería'],
       'stats.projects': 'proyectos',
       'stats.backend': 'con back-end',
       'stats.tech': 'tecnologías',
@@ -746,7 +746,7 @@ window.I18N = {
         ]
       },
       education: [
-        { title: 'Engenharia de Software (graduação)', org: 'FIAP' },
+        { title: 'Engenharia de Software (graduação)', org: 'FIAP', note: 'Início em fevereiro de 2027' },
         { title: 'Ensino médio', org: 'Colégio Salesiano Dom Bosco' }
       ],
       courses: [
@@ -781,7 +781,7 @@ window.I18N = {
         ]
       },
       education: [
-        { title: 'Software Engineering (bachelor’s degree)', org: 'FIAP'},
+        { title: 'Software Engineering (bachelor’s degree)', org: 'FIAP', note: 'Starting February 2027' },
         { title: 'High school', org: 'Colégio Salesiano Dom Bosco' }
       ],
       courses: [
@@ -816,7 +816,7 @@ window.I18N = {
         ]
       },
       education: [
-        { title: 'Ingeniería de Software (grado)', org: 'FIAP' },
+        { title: 'Ingeniería de Software (grado)', org: 'FIAP', note: 'Inicio en febrero de 2027' },
         { title: 'Enseñanza media', org: 'Colégio Salesiano Dom Bosco' }
       ],
       courses: [
@@ -976,16 +976,18 @@ window.I18N = {
         done: []
       },
       'landing-sobrancelhas': {
-        title: 'Landing page para designer de sobrancelhas',
-        summary: 'Landing page para uma profissional de design de sobrancelhas que atende a domicílio, com agendamento online e galeria de trabalhos.',
-        story: 'Parte da estrutura do Studio B’Sant e ganha mais recursos: agenda online integrada, carrossel e página de fotos dos trabalhos reais e um botão de WhatsApp só para dúvidas. É um projeto somente de front-end.',
+        title: 'Chagas Sobrancelhas',
+        summary: 'Site para uma profissional de design de sobrancelhas que atende a domicílio, com agendamento online e galeria de trabalhos.',
+        story: 'Parte da estrutura do Studio B’Sant e ganha mais recursos: agenda online integrada, carrossel e página de fotos e vídeos dos trabalhos reais e um botão de WhatsApp só para dúvidas. É um projeto somente de front-end.',
         challenge: 'Aproveitar uma agenda online que já funciona, com lembretes automáticos, em um fluxo simples de agendamento pelo celular, sem back-end próprio, e mostrar os trabalhos reais em fotos.',
         done: [
           'Botão Agendar que leva à agenda online da profissional',
-          'Carrossel de fotos e página de fotos dos trabalhos, com opção de ampliar',
-          'Menu com horário de atendimento, local e botão Como chegar',
-          'Botão flutuante de WhatsApp para dúvidas',
-          'Animação de entrada com duas portas que abrem com zoom'
+          'Carrossel de fotos e página de fotos e vídeos dos trabalhos, com opção de ampliar',
+          'Seção de atendimento com o endereço e o botão Como chegar',
+          'Botão de WhatsApp para dúvidas',
+          'Animação de entrada com duas portas que abrem com zoom, com botão para pular',
+          'Páginas de política de privacidade, termos de uso, cookies e reembolso',
+          'Site publicado na Vercel'
         ]
       },
       'studio-bsant': {
@@ -1084,16 +1086,18 @@ window.I18N = {
         done: []
       },
       'landing-sobrancelhas': {
-        title: 'Landing page for an eyebrow designer',
-        summary: 'Landing page for an eyebrow design professional who works at the client’s home, with online booking and a gallery of her work.',
-        story: 'It starts from the Studio B’Sant structure and adds more features: integrated online scheduling, a carousel and a photo page of real work, and a WhatsApp button just for questions. It is a front-end only project.',
+        title: 'Chagas Sobrancelhas',
+        summary: 'Website for an eyebrow design professional who works at the client’s home, with online booking and a gallery of her work.',
+        story: 'It starts from the Studio B’Sant structure and adds more features: integrated online scheduling, a carousel and a photo and video page of real work, and a WhatsApp button just for questions. It is a front-end only project.',
         challenge: 'Reuse an online schedule that already works, with automatic reminders, in a simple booking flow on mobile, without a back-end of its own, and show real work in photos.',
         done: [
           'Book button that leads to the professional’s online schedule',
-          'Photo carousel and a photo page of the work, with zoom',
-          'Menu with opening hours, location and a How to get there button',
-          'Floating WhatsApp button for questions',
-          'Entrance animation with two doors that open with a zoom'
+          'Photo carousel and a photo and video page of the work, with zoom',
+          'Service section with the address and a How to get there button',
+          'WhatsApp button for questions',
+          'Entrance animation with two doors that open with a zoom, with a skip button',
+          'Privacy policy, terms of use, cookies and refund pages',
+          'Site published on Vercel'
         ]
       },
       'studio-bsant': {
@@ -1192,16 +1196,18 @@ window.I18N = {
         done: []
       },
       'landing-sobrancelhas': {
-        title: 'Landing page para diseñadora de cejas',
-        summary: 'Landing page para una profesional de diseño de cejas que atiende a domicilio, con reserva en línea y galería de trabajos.',
-        story: 'Parte de la estructura de Studio B’Sant y suma más recursos: agenda en línea integrada, carrusel y página de fotos de trabajos reales, y un botón de WhatsApp solo para consultas. Es un proyecto solo de front-end.',
+        title: 'Chagas Sobrancelhas',
+        summary: 'Sitio para una profesional de diseño de cejas que atiende a domicilio, con reserva en línea y galería de trabajos.',
+        story: 'Parte de la estructura de Studio B’Sant y suma más recursos: agenda en línea integrada, carrusel y página de fotos y videos de trabajos reales, y un botón de WhatsApp solo para consultas. Es un proyecto solo de front-end.',
         challenge: 'Aprovechar una agenda en línea que ya funciona, con recordatorios automáticos, en un flujo simple de reserva desde el celular, sin back-end propio, y mostrar los trabajos reales en fotos.',
         done: [
           'Botón Agendar que lleva a la agenda en línea de la profesional',
-          'Carrusel de fotos y página de fotos de los trabajos, con opción de ampliar',
-          'Menú con horario de atención, ubicación y botón Cómo llegar',
-          'Botón flotante de WhatsApp para consultas',
-          'Animación de entrada con dos puertas que se abren con zoom'
+          'Carrusel de fotos y página de fotos y videos de los trabajos, con opción de ampliar',
+          'Sección de atención con la dirección y el botón Cómo llegar',
+          'Botón de WhatsApp para consultas',
+          'Animación de entrada con dos puertas que se abren con zoom, con botón para saltar',
+          'Páginas de política de privacidad, términos de uso, cookies y reembolso',
+          'Sitio publicado en Vercel'
         ]
       },
       'studio-bsant': {
